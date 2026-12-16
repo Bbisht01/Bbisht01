@@ -12,9 +12,9 @@
 
 ### Hi, I'm Babita 👋
 
-I'm a frontend-focused software developer. Since 2022 I have built web products, including banking applications, with **React, TypeScript and Next.js**. I care about reusable components, fast pages and interfaces that work in more than one language.
+I'm a software developer with a strong frontend background. Since 2022 I have built web products, including banking applications, with **React, TypeScript and Next.js**. I care about reusable components, fast pages and interfaces that work in more than one language.
 
-I'm based in Tokyo and looking for a **frontend role in Japan**.
+I also trained in full stack development (MERN) and want to do more backend work. I'm **open to full stack and frontend roles**.
 
 ### What I've worked on
 
@@ -25,8 +25,16 @@ I'm based in Tokyo and looking for a **frontend role in Japan**.
 
 ### Tech I use
 
+**Frontend and tooling**
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,html,css,sass,tailwind,materialui,d3,jest,webpack,vite,jenkins,git&perline=8" alt="TypeScript, JavaScript, React, Next.js, Redux, HTML, CSS, Sass, Tailwind CSS, Material UI, D3.js, Jest, Webpack, Vite, Jenkins, Git">
+</p>
+
+**Backend, from my full stack training**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB">
 </p>
 
 Also: React Native, micro-frontends, Core Web Vitals, Web Workers, WebSockets and CI/CD.
