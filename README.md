@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://babita-bisht-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-8427AD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/babita-bisht/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:bishtbabita0695@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://babita-bisht-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-8427AD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/babita-bisht/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" target="_blank"></a>
+  <a href="mailto:bishtbabita0695@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" target="_blank"></a>
 </p>
 
 ### Hi, I'm Babita 👋
