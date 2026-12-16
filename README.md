@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://babita-bisht-portfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-8427AD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/babita-bisht/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" ></a>
-  <a href="mailto:bishtbabita0695@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://babita-bisht-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-8427AD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/babita-bisht/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" ></a>
+  <a href="mailto:bishtbabita0695@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ### Hi, I'm Babita 👋
